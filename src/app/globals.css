@@ -3,27 +3,15 @@
 @theme inline {
   /* Brand colours */
   --color-navy:        #0B1F3A;
-  --color-royal:       #155EEF;
-  --color-bright:      #00A6FF;
+  --color-orange:      #FF6B35;
   --color-white:       #FFFFFF;
-  --color-light-bg:    #F4F7FB;
-  --color-dark-text:   #172033;
+  --color-light-bg:    #F5F5F7;
+  --color-dark-text:   #0B1F3A;
   --color-muted:       #667085;
-  --color-border:      #E2E8F0;
+  --color-border:      #EBEBEB;
 
   /* Typography */
   --font-sans: 'Inter', 'Manrope', system-ui, sans-serif;
-
-  /* Radius */
-  --radius-sm:  4px;
-  --radius-md:  8px;
-  --radius-lg:  12px;
-  --radius-xl:  16px;
-  --radius-2xl: 24px;
-
-  /* Shadows */
-  --shadow-card: 0 4px 24px 0 rgba(11,31,58,0.08);
-  --shadow-card-hover: 0 8px 40px 0 rgba(21,94,239,0.14);
 }
 
 *, *::before, *::after {
@@ -35,14 +23,14 @@ html {
 }
 
 body {
-  background: #F4F7FB;
-  color: #172033;
+  background: #ffffff;
+  color: #0B1F3A;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Reduced-motion support */
+/* Reduced-motion */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
@@ -50,14 +38,14 @@ body {
   }
 }
 
-/* Focus styles */
+/* Focus ring — orange, not blue */
 :focus-visible {
-  outline: 2px solid #155EEF;
+  outline: 2px solid #FF6B35;
   outline-offset: 2px;
   border-radius: 4px;
 }
 
 /* Scrollbar */
 ::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: #F4F7FB; }
-::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 3px; }
+::-webkit-scrollbar-track { background: #F5F5F7; }
+::-webkit-scrollbar-thumb { background: #D1D5DB; border-radius: 3px; }
