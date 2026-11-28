@@ -129,7 +129,7 @@ export default function HomePage() {
             {/* Main circle image */}
             <div className="relative w-[420px] h-[420px] rounded-full overflow-hidden border-4 border-white shadow-2xl shadow-[#0B1F3A]/10">
               <Image
-                src="/Top Custom Web Application Development Company in India for Scalable Solutions.jpg"
+                src="/home.jpg"
                 alt="INQUIB — digital solutions team"
                 fill
                 className="object-cover"
@@ -172,7 +172,7 @@ export default function HomePage() {
           <div className="relative">
             <div className="relative rounded-3xl overflow-hidden aspect-[4/3]">
               <Image
-                src="/Top 5 Key Factors to Consider for a Successful Website Design.jpg"
+                src="/Enterprise Applications Development_ A Complete Overview.jpg"
                 alt="INQUIB technology approach"
                 fill
                 className="object-cover"
@@ -535,12 +535,6 @@ export default function HomePage() {
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-[#FF6B35] text-white text-sm font-bold rounded-full hover:bg-[#e85a26] transition-colors shadow-lg shadow-[#FF6B35]/30"
               >
                 Start a Project
-              </Link>
-              <Link
-                href="/contact"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white/10 text-white text-sm font-bold rounded-full border border-white/20 hover:bg-white/15 transition-colors"
-              >
-                Contact INQUIB
               </Link>
             </div>
           </div>
